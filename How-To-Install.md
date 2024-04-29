@@ -1,4 +1,4 @@
-# Launcher
+# Launcher Installation
 If you wanna install from any launcher just search the modpack's name or download [latest release](https://modrinth.com/modpack/elysium-days/versions) in here and via "Import From Zip" option on your launcher select the mrpack and you're done!
 
 # Zip Installation For Servers
