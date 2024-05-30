@@ -1,4 +1,4 @@
-Theres currently 2 glitches that is can be appearing because of your mistakes, it can be fixed easily so let me tell you how :)
+Theres currently 1 known glitch that is can be appearing because of your mistakes, it can be fixed easily so let me tell you how :)
 
 ### 1. Fresh Moves Broken Eyes
 If your skin's eyes are broken even tho you didn't put the pixels intentionally to enable the face animations of your skin, then it is because of a unintended pixels added by accident, heres an example!
