@@ -8,4 +8,6 @@ If your skin's eyes are broken even tho you didn't put the pixels intentionally 
 These black lines are wrong, instead all the sides of the faces should be 8x8, that goes for both head, and second layer's sides.
 ### 2. My game crashed, why? :(
 Well, open a issue on github, or just join Elysium Days discord server and send your logs to me using this [website](https://mclo.gs/).
+### 3. Weird Texts On Screen While Joining
+This is caused when your friend doesn't have the latest Elysium Days version but you do, to fix it, please let your friend update the Modpack.
 
