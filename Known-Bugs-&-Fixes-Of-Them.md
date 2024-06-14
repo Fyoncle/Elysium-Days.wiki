@@ -15,5 +15,5 @@ This is caused when you didn't install fabric for the server but opened a vanill
 ### 5. Broken Fonts
 ![image](https://github.com/Fyoncle/Elysium-Days/assets/63975256/80f0d98e-1a72-471d-ab50-e4abee500b01)
 
-If your fonts look like this, that means you didn't allocate enough RAM, Elysium Days reqiures minimum 5 GB+ Allocated, but 6 GB suggested, if you don't allocate it enough ram, your game will run out of memory and don't load stuff properly.
+If your fonts look like this, that means you didn't allocate enough RAM, Elysium Days reqiures minimum 4 GB+ Allocated, but 6 GB suggested, if you don't allocate it enough ram, your game will run out of memory and don't load stuff properly.
 
