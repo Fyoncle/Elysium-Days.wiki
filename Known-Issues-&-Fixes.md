@@ -13,7 +13,7 @@ Well, either open a issue on github or just join Elysium Days Discord Server and
 ### 3. Weird Texts On Screen While Joining A Server
 ![image](https://github.com/Fyoncle/Elysium-Days/assets/63975256/5057177c-9a56-43e5-a4d0-ab292a237842)
 
-This is caused when server have a different Elysium Days version installed than yours. To fix it please use the same Elysium Days version as the server does.
+This happens when the server is using a different version of Elysium  Days than the version you are using. To fix it please use the same Elysium Days version as the server does.
 #
 ### 4. In Servers Floating Blocks & Pink Beds
 This is caused when you didn't install fabric for the server but opened a vanilla server and tried to join to it with a modded client, please watch [this](https://www.youtube.com/watch?v=sg91I4vg7ew) video to properly create a fabric server.
