@@ -7,13 +7,15 @@ If your skin's eyes are broken even tho you didn't put the pixels intentionally 
 
 These black lines are wrong, instead all the sides of the faces should be 8x8, that goes for both head, and second layer's sides.
 ### 2. Game Crashes
-Well, open a issue on github, or just join Elysium Days discord server and send your logs to me using this [website](https://mclo.gs/).
-### 3. Weird Texts On Screen While Joining
-This is caused when your friend doesn't have the latest Elysium Days version but you do, to fix it, please let your friend update the Modpack.
+Well, open a issue on github, or just join Elysium Days Discord Server and share your log by uploading to [mclo.gs](https://mclo.gs/).
+### 3. Weird Texts On Screen While Joining A Server
+![image](https://github.com/Fyoncle/Elysium-Days/assets/63975256/5057177c-9a56-43e5-a4d0-ab292a237842)
+
+This is caused when server have a different Elysium Days version installed than yours. To fix it please use the same Elysium Days version as the server does.
 ### 4. In Servers Floating Blocks & Pink Beds
-This is caused when you didn't install fabric for the server but opened a vanilla server and tried to join to it with a modded client, please be sure to watch tutorials for creating a fabric server.
+This is caused when you didn't install fabric for the server but opened a vanilla server and tried to join to it with a modded client, please watch [this](https://www.youtube.com/watch?v=sg91I4vg7ew) video to properly create a fabric server.
 ### 5. Broken Fonts
 ![image](https://github.com/Fyoncle/Elysium-Days/assets/63975256/80f0d98e-1a72-471d-ab50-e4abee500b01)
 
-If your fonts look like this, that means you didn't allocate enough RAM, Elysium Days reqiures minimum 4 GB+ Allocated, but 6 GB suggested, if you don't allocate it enough ram, your game will run out of memory and don't load stuff properly.
+If your fonts look like this, thats usually because you didn't allocate enough RAM, Elysium Days reqiures minimum 4 GB+ Allocated, but 6 GB suggested, if you don't allocate it enough ram, your game will run out of memory and don't load stuff properly.
 
