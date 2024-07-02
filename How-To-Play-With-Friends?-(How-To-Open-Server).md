@@ -1,7 +1,7 @@
 # Theres basically 3 popular ways to do that!
 
 ### 1. Buying a server hosting!
-First you need to choose a hosting website and buy a server from there! (Unless it says otherwise, it's 24/7)
+For this way you need to choose a hosting website and buy a server from there! (Unless it says otherwise, it's 24/7)
 #
 ### 2. Hosting a server from your PC!
 Since its complicated to explain in text, heres a [video](https://www.youtube.com/watch?v=sg91I4vg7ew) for you to understand it better!
