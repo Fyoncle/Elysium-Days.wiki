@@ -1,4 +1,4 @@
-Theres basically 3 popular ways to do that!
+# Theres basically 3 popular ways to do that!
 
 ### 1. Buying a server hosting!
 First you need to choose a hosting website and buy a server from there! (Unless it says otherwise, it's 24/7)
