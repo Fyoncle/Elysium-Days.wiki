@@ -20,4 +20,8 @@ This is caused when you didn't install fabric for the server but opened a vanill
 ![image](https://github.com/Fyoncle/Elysium-Days/assets/63975256/80f0d98e-1a72-471d-ab50-e4abee500b01)
 
 If your fonts look like this, thats usually because you didn't allocate enough RAM, Elysium Days reqiures minimum 4 GB+ Allocated, but 6 GB suggested, if you don't allocate it enough ram, your game will run out of memory and don't load stuff properly.
+#
+### 6. Nether Plains Biome
+If you see Plains biomes above Y 256 in the nether, this means that you have a world created before ED 4.2.0 which made breaking changes, Please update to ED 4.2.0 or above then watch [this](https://youtu.be/Z0cHV8PHKFU?t=70) video here, delete your Nether files and then enter the portal to create it again.
+
 
