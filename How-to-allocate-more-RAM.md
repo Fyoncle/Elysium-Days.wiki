@@ -55,9 +55,7 @@ And for the Maximum Memory allocate minimum 5120 which equals to 5 GB.
 
 **6 GB is suggested though.**
 
-This is for general RAM allocation, if u individually wanna allocate RAM to Elysium Days, go to Instances in the side menu, click Settings on the Elysium Days instance and allocate minimum 5120 which equals to 5 GB.
-
-**6 GB is suggested though.**
+This is for general RAM allocation, if u individually wanna allocate RAM to Elysium Days, go to Instances in the side menu, click Settings on the Elysium Days instance and allocate RAM here.
 
 ![image](https://github.com/user-attachments/assets/5496512f-ee5f-48f1-9616-3a5cb77f350a)
 
