@@ -1,5 +1,5 @@
 ### 1. Unintended Animated Eyes Glitch
-If your skin's eyes are broken even tho you didn't put the pixels intentionally to enable the face animations of your skin, then it is because of a unintended pixels added by accident in your skin's head part, heres an example!
+If your skin's eyes are broken even tho you didn't put the pixels intentionally to enable the face animations of your skin, then it is because of unintended pixels added by accident in your skin's head part, heres an example!
 
 ![image](https://github.com/Fyoncle/Elysium-Days/assets/63975256/993ff119-6052-48a1-b060-9d5730c87f76)
 
