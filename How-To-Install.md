@@ -1,10 +1,20 @@
-# Installation For Other Launchers
-If you wanna install from any launcher just search the modpack's name or download [latest release](https://modrinth.com/modpack/elysium-days/versions) in here and via "Import From Zip" option on your launcher select the .mrpack file you installed and that's it!
+# Installation Guide for Elysium Days
 
-**If you're using CurseForge, you have to use the method below which is the server method!**
+## Installation for Launchers
+To install Elysium Days on any launcher:
+1. Search for the modpack's name directly in the launcher.
+2. If your launcher, including CurseForge, doesn't support Elysium Days, refer to the [Installation for Servers](https://github.com/Fyoncle/Elysium-Days/wiki/How-To-Install/_edit#installation-for-servers) section below.
 
-# Installation For Servers
-If you're looking for server files, you should download the [latest release](https://modrinth.com/modpack/elysium-days/versions) of Elysium Days then use website called [Mrpack To Zip](https://jamie.codeberg.page/mrpack-to-zip/@master/) and place the [latest release](https://modrinth.com/modpack/elysium-days/versions)'s .mrpack file here then click download, and you will have modpack files in a zip file.
+---
 
-# Elysium Days Installable On Aternos or Exaraton?
-Yes, Aternos and Exaraton does support Elysium Days. Just choose modpack and search up Elysium Days!
+## Installation for Servers
+To set up Elysium Days for a server:
+> (or an unsupported launcher)
+1. Download the [latest release](https://modrinth.com/modpack/elysium-days/versions) of the modpack.
+2. Visit [Mrpack To Zip](https://jamie.codeberg.page/mrpack-to-zip/@master/) and upload the `.mrpack` file you downloaded.
+3. Click **Download**, and you'll get the modpack files as a `.zip`.
+
+---
+
+## Is Elysium Days Installable on Aternos or Exaraton?
+Yes! Both **Aternos** and **Exaraton** support Elysium Days. Simply search for "Elysium Days" in the modpack options and select it to get started.
