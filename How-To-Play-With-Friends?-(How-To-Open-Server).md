@@ -17,7 +17,7 @@ If you prefer to host a server on your own computer, check out [this video tutor
 
 ---
 
-## 3. Using the E4MC mod in Elysium Days
+## 3. Using the E4MC Mod (Built-in Elysium Days)
 This method allows you to host a server without port forwarding. Simply:
 1. Open the **ESC menu** in Minecraft.
 2. Click **"Open to LAN"** to start the server.
