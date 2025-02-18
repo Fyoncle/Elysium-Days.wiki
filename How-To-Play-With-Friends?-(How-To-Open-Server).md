@@ -17,7 +17,7 @@ If you prefer to host a server on your own computer, check out [this video tutor
 
 ---
 
-## 3. Using the E4MC Mod (Built-in Elysium Days)
+## 3. Using the Cloudflared mod (Built-in Elysium Days)
 This method allows you to host a server without port forwarding. Simply:
 1. Open the **ESC menu** in Minecraft.
 2. Click **"Open to LAN"** to start the server.
@@ -26,13 +26,3 @@ This method allows you to host a server without port forwarding. Simply:
 ### Key Notes:
 - Your friends can only join while you're online.
 - Requires everyone to have an original Minecraft account.
-
----
-
-## 4. Using the Cloudflared Mod (Built-In Elysium Days)
-This mod also allows you to host a server without port forwarding. Simply:
-2. Open the **ESC menu** in Minecraft.
-3. Click **"Open to LAN"** to start the server.
-4. An IP address will be displayed in the chat; share this with your friends.
-
-This approach is straightforward and requires no additional setup beyond disabling E4MC.
