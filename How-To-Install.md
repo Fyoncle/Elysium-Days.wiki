@@ -11,7 +11,7 @@ To install Elysium Days on any launcher:
 To set up Elysium Days for a server:
 > (or an unsupported launcher)
 1. Download the [latest release](https://modrinth.com/modpack/elysium-days/versions) of the modpack.
-2. Visit [Mrpack To Zip](https://jamie.codeberg.page/mrpack-to-zip/@master/) and upload the `.mrpack` file you downloaded.
+2. Visit [Mrpack to Zip](https://jamie.codeberg.page/mrpack-to-zip/@master/) and upload the `.mrpack` file you downloaded.
 3. Click **Download**, and you'll get the modpack files as a `.zip`.
 
 ---
