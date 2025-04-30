@@ -3,19 +3,19 @@
 
 First make your way up to the library.
 
-![image](https://github.com/user-attachments/assets/33651ed6-a002-477d-bdb7-1013fde02517)
+![image](https://github.com/user-attachments/assets/d8285b1c-7b83-4b9b-a1e9-98a955d08e51)
 
-Choose Elysium Days instance.
+Choose the Elysium Days instance.
 
-![image](https://github.com/user-attachments/assets/05791e13-c5fd-4cee-8687-1e42716f8881)
+![image](https://github.com/user-attachments/assets/680d6538-fd6d-4a0e-846a-eaa6fa662c6f)
 
-Visit Options.
+Visit Instance Settings.
 
-![image](https://github.com/user-attachments/assets/15458d4c-b7c1-459f-8b4d-7da3f0c6e57f)
+![image](https://github.com/user-attachments/assets/562c5468-9794-48d5-9ae1-0d6111156e11)
 
-And change maximum memory allocation to __minimum__ 5120 of ram, **but 6144 is suggested**.
+And change maximum memory allocation to __minimum__ 5120 of ram, **but 6144 is strongly recommended**.
 
-![image](https://github.com/user-attachments/assets/0372a7ac-2e12-440a-8540-a60d54c8d9b3)
+![image](https://github.com/user-attachments/assets/b5f76003-8407-4efd-9f00-2e9e064b09c7)
 
 </details>
 
