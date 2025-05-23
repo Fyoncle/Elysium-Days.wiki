@@ -3,7 +3,7 @@
 ## Installation for Launchers
 To install Elysium Days on any launcher:
 1. Search for the modpack's name directly in the launcher.
-2. If your launcher, including CurseForge, doesn't support Elysium Days, refer to the [Installation for Servers](https://github.com/Fyoncle/Elysium-Days/wiki/How-To-Install/_edit#installation-for-servers) section below.
+2. If your launcher, including CurseForge, doesn't support Elysium Days, refer to the [Installation for Servers](https://github.com/Fyoncle/Elysium-Days/wiki/How-To-Install/installation-for-servers) section below.
 
 ---
 
