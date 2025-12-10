@@ -1,1 +1,1 @@
-# This wiki is deprecated. Please use the [New Wiki](https://moddedmc.wiki/en/project/elysium-days/docs/getting_started) instead.
+# This wiki is deprecated. Please use the [New Wiki](https://fyoncle.gitbook.io/elysium-days) instead.
