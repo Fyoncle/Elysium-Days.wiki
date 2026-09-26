@@ -1,1 +1,1 @@
-# This wiki is deprecated. Please use the [New Wiki](https://fyoncle.gitbook.io/elysium-days) instead.
+ 
